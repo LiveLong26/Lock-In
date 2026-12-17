@@ -1,4 +1,4 @@
-# RepForge — iPhone workout tracker
+# Lock-In — iPhone workout tracker
 
 This project includes the RepForge dark-mode workout tracker, exercise library, workout plans, workout logging, progress history, email sign-up/login, and private per-account cloud sync through Supabase.
 
