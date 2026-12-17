@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "RepForge",
+    "slug": "repforge",
+    "scheme": "repforge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.repforge"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font"
+    ]
+  }
+}
